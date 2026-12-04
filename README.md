@@ -11,14 +11,6 @@ Where this README previously used production-oriented or absolutist language, se
 - Purpose: Provide code, experiments, and example-run outputs used to investigate polymer corrections, SU(2)-based volume eigenvalues, and cross-repository integration patterns in this workspace.
 - Not a production system: numerical outputs depend on configuration, random seeds, and solver tolerances.
 
-## What changed (guidance for maintainers)
-
-- Replaced production claims with research-stage phrasing.
-- Added this `Scope, Validation & Limitations` section to clarify how to reproduce and interpret numeric outputs.
-- Where numeric performance or integration metrics are listed, label them as "example-run" values and supply the scripts and environment used to produce them when publishing results.
-
-If you prefer a branch/PR workflow instead of direct updates, I can reapply these edits on a feature branch and open a PR for review.
-
 ## Scope, Validation & Limitations
 
 Scope
@@ -33,12 +25,6 @@ Limitations and Caveats
 - Numerical results are sensitive to solver tolerances, discretization choices, and parameter initializations; perform sensitivity analyses before generalizing results.
 - Integration metrics that depend on other repositories require pinning dependent repos to specific commit ids to be reproducible.
 - Some numeric factors and percentages previously reported are example-run measurements from internal test harnesses. Before citing them externally, include the corresponding raw artifacts and UQ reports.
-
-## Conservative Rewording Examples
-
-- "Production-ready" → "Research prototype; further validation required before deployment"
-- "Complete integration" → "Integration tested in prototype scenarios; reproducibility requires pinned commit ids and environment artifacts"
-- Specific numeric metrics → "Observed in example-run; see examples/ and src/validation/ for reproduction"
 
 ## Quick Repro Steps (example)
 
@@ -69,12 +55,9 @@ lqg-volume-quantization-controller/
 
 ## Integration notes
 
-- This repository contains integration examples with other workspace components. For reproducible cross-repo experiments, maintainers should include exact commit ids for each integrated repo and attach raw outputs.
-- If you want, I can add a short `integration/README.md` template that lists the required commit ids and the minimal reproduce steps for cross-repo experiments.
+- This repository contains integration examples with other workspace components. For reproducible cross-repo experiments, include exact commit ids for each integrated repo and attach raw outputs.
 
 ## License
 
-This repository remains under the existing license. If you want, I can add a short contributor note asking maintainers to attach UQ artifacts when publishing numeric claims.
+No LICENSE file is included in this repository yet, so no licence terms are currently stated.
 
-```
-```
