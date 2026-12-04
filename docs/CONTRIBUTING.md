@@ -220,7 +220,6 @@ This project is licensed under the MIT License. All contributions must:
 
 ### Integration Partners
 - [warp-spacetime-stability-controller](../warp-spacetime-stability-controller): Real-time control
-- [artificial-gravity-field-generator](../artificial-gravity-field-generator): Validation framework
 - [polymerized-lqg-matter-transporter](../polymerized-lqg-matter-transporter): Multi-field coordination
 
 ## 📞 Contact
